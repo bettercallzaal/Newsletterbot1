@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2025-09-29",
+    "type": "weekly_newsletter",
+    "title": "ZAO Weekly Intelligence - Week 1",
+    "priority": "high"
+  },
+  {
+    "date": "2025-10-01",
+    "type": "builder_spotlight",
+    "title": "Builder Spotlight - Music Web3 Innovator",
+    "priority": "medium"
+  },
+  {
+    "date": "2025-10-03",
+    "type": "market_analysis",
+    "title": "Music NFT Market Deep-Dive",
+    "priority": "medium"
+  },
+  {
+    "date": "2025-10-06",
+    "type": "weekly_newsletter",
+    "title": "ZAO Weekly Intelligence - Week 2",
+    "priority": "high"
+  },
+  {
+    "date": "2025-10-08",
+    "type": "builder_spotlight",
+    "title": "Builder Spotlight - Music Web3 Innovator",
+    "priority": "medium"
+  },
+  {
+    "date": "2025-10-10",
+    "type": "market_analysis",
+    "title": "Music NFT Market Deep-Dive",
+    "priority": "medium"
+  },
+  {
+    "date": "2025-10-13",
+    "type": "weekly_newsletter",
+    "title": "ZAO Weekly Intelligence - Week 3",
+    "priority": "high"
+  },
+  {
+    "date": "2025-10-15",
+    "type": "builder_spotlight",
+    "title": "Builder Spotlight - Music Web3 Innovator",
+    "priority": "medium"
+  },
+  {
+    "date": "2025-10-17",
+    "type": "market_analysis",
+    "title": "Music NFT Market Deep-Dive",
+    "priority": "medium"
+  },
+  {
+    "date": "2025-10-20",
+    "type": "weekly_newsletter",
+    "title": "ZAO Weekly Intelligence - Week 4",
+    "priority": "high"
+  },
+  {
+    "date": "2025-10-22",
+    "type": "builder_spotlight",
+    "title": "Builder Spotlight - Music Web3 Innovator",
+    "priority": "medium"
+  },
+  {
+    "date": "2025-10-24",
+    "type": "market_analysis",
+    "title": "Music NFT Market Deep-Dive",
+    "priority": "medium"
+  }
+]

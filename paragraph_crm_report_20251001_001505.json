@@ -1,0 +1,29 @@
+{
+  "generated_at": "2025-10-01T00:15:05.740574",
+  "platform_overview": {
+    "total_stats": {
+      "total_posts": 0,
+      "unique_creators": 0,
+      "unique_publications": 0,
+      "avg_word_count": null,
+      "paywall_posts": null
+    },
+    "growth_data": [],
+    "top_categories": [],
+    "creator_leaderboard": []
+  },
+  "token_ecosystem": {
+    "trending_tokens": [],
+    "token_trends": [],
+    "top_token_creators": []
+  },
+  "remix_analytics": {
+    "total_remixes": 0,
+    "posts_remixed": 0,
+    "active_remixers": 0,
+    "remix_types": {},
+    "viral_posts": [],
+    "top_influencers": []
+  },
+  "insights": []
+}

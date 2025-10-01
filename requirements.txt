@@ -1,0 +1,48 @@
+# ZAO Music Intelligence System - Dependencies
+# Core system requirements for production deployment
+
+# HTTP Requests and Web Scraping
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# Data Processing and Analysis
+python-dateutil>=2.8.0
+pandas>=1.5.0
+numpy>=1.24.0
+
+# CLI and User Interface
+click>=8.0.0
+rich>=12.0.0
+
+# AI and Natural Language Processing
+openai>=1.0.0
+nltk>=3.8.0
+textblob>=0.17.0
+
+# Database and Storage
+sqlite3  # Built into Python standard library
+
+# JSON and Data Handling
+# json - Built into Python standard library
+# datetime - Built into Python standard library
+# logging - Built into Python standard library
+# subprocess - Built into Python standard library
+# argparse - Built into Python standard library
+
+# Optional: Enhanced Analytics (uncomment if needed)
+# scikit-learn>=1.3.0
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+# plotly>=5.15.0
+
+# Optional: API Framework (uncomment for API deployment)
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
+# pydantic>=2.0.0
+
+# Development and Testing (uncomment for development)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.5.0

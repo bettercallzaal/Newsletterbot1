@@ -1,0 +1,44 @@
+{
+  "avg_sentence_length": 13.65,
+  "avg_paragraph_length": 0.6285714285714286,
+  "vocabulary_complexity": 0.5950704225352113,
+  "common_phrases": [
+    "when i",
+    "i see",
+    "the real",
+    "when human",
+    "we re",
+    "isn t",
+    "it s",
+    "create and",
+    "s about",
+    "about humans"
+  ],
+  "tone_indicators": {
+    "analytical": 0,
+    "thoughtful": 3,
+    "passionate": 0,
+    "technical": 2,
+    "creative": 2,
+    "conversational": 1
+  },
+  "structural_patterns": {
+    "total_lines": 35,
+    "paragraphs": 22,
+    "empty_lines": 13,
+    "lists": 0,
+    "numbered_lists": 0,
+    "headers": 0,
+    "questions": 1,
+    "exclamations": 0,
+    "quotes": 0,
+    "code_blocks": 0,
+    "emphasis": 0
+  },
+  "preferred_topics": [
+    "technology",
+    "music",
+    "art"
+  ],
+  "writing_voice": "thoughtful"
+}

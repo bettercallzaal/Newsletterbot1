@@ -1,0 +1,840 @@
+{
+  "generated_at": "2025-10-01T00:37:10.895377",
+  "report_type": "paragraph_master_dashboard",
+  "executive_summary": {
+    "platform_health": {
+      "total_posts": 11,
+      "total_creators": 6,
+      "total_publications": 6,
+      "avg_posts_per_creator": 1.8,
+      "platform_growth_score": 52
+    },
+    "content_quality": {
+      "avg_word_count": 38.0,
+      "quality_score": 40.416666666666664,
+      "content_diversity": 10,
+      "long_form_percentage": 45.2
+    },
+    "monetization_health": {
+      "monetization_rate": 18.2,
+      "paywall_adoption": 18.2,
+      "tip_adoption": 91.7,
+      "revenue_potential_score": 66.4
+    },
+    "community_dynamics": {
+      "collaboration_opportunities": 4,
+      "emerging_creators": 2,
+      "network_density": 0.67,
+      "community_health_score": 50
+    },
+    "token_ecosystem": {
+      "token_posts": 0,
+      "crypto_focus_percentage": 63.6,
+      "token_creators": 0,
+      "web3_adoption_score": 75.8
+    }
+  },
+  "key_insights": [
+    {
+      "type": "growth",
+      "priority": "high",
+      "insight": "Creator retention needs attention - average only 1.8 posts per creator",
+      "action": "Implement creator onboarding and engagement programs"
+    },
+    {
+      "type": "monetization",
+      "priority": "medium",
+      "insight": "Low monetization rate at 18.2%",
+      "action": "Educate creators on paywall and premium content strategies"
+    },
+    {
+      "type": "ecosystem",
+      "priority": "medium",
+      "insight": "Strong crypto/Web3 focus - leverage for token integrations",
+      "action": "Develop token-gating and crypto monetization features"
+    },
+    {
+      "type": "content",
+      "priority": "medium",
+      "insight": "Content tends to be short-form - opportunity for depth",
+      "action": "Encourage longer-form content with better monetization"
+    }
+  ],
+  "strategic_recommendations": {
+    "immediate_actions": [
+      {
+        "action": "Launch creator collaboration program",
+        "reason": "4 opportunities identified",
+        "expected_impact": "Increase creator engagement by 25%"
+      },
+      {
+        "action": "Implement tip optimization features",
+        "reason": "High tip adoption rate shows monetization potential",
+        "expected_impact": "Boost creator revenue by 15%"
+      },
+      {
+        "action": "Create content quality incentives",
+        "reason": "Average word count is low, quality content drives value",
+        "expected_impact": "Improve content depth and engagement"
+      }
+    ],
+    "short_term_strategy": [
+      {
+        "strategy": "Token integration and Web3 monetization",
+        "reason": "63.6% crypto focus",
+        "expected_impact": "Capture Web3-native revenue streams"
+      },
+      {
+        "strategy": "Creator mentorship program",
+        "reason": "2 emerging creators need guidance",
+        "expected_impact": "Accelerate creator growth and retention"
+      },
+      {
+        "strategy": "Premium content marketplace",
+        "reason": "Only 18.2% paywall adoption",
+        "expected_impact": "Increase creator monetization options"
+      }
+    ],
+    "long_term_vision": [
+      {
+        "vision": "Become the leading Web3 creator economy platform",
+        "reason": "Strong crypto community and token ecosystem",
+        "expected_impact": "Market leadership in decentralized publishing"
+      },
+      {
+        "vision": "AI-powered content and creator matching",
+        "reason": "Rich data on creator behavior and preferences",
+        "expected_impact": "Optimize creator success and platform growth"
+      },
+      {
+        "vision": "Cross-platform creator network",
+        "reason": "Strong collaboration potential and network effects",
+        "expected_impact": "Expand beyond publishing to full creator ecosystem"
+      }
+    ]
+  },
+  "detailed_analytics": {
+    "creator_performance": {
+      "creator_stats": [
+        {
+          "author_handle": "jacq",
+          "author_wallet": "0x69F3dAb38223298520aF6AA4bcB308d4411C2552",
+          "total_posts": 5,
+          "avg_word_count": 40.6,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 5,
+          "token_gated_posts": 0,
+          "categories_covered": 5,
+          "latest_post": "2025-10-01 00:23:51.240965",
+          "first_post": "2025-10-01 00:23:51.213101",
+          "monetization_score": 32.5,
+          "days_active": 1,
+          "posts_per_week": 35.0
+        },
+        {
+          "author_handle": "Rani Haddad",
+          "author_wallet": "0x089FCE8bE711CABc806d69B1d0d5aebd52A06455",
+          "total_posts": 2,
+          "avg_word_count": 40.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 2,
+          "token_gated_posts": 1,
+          "categories_covered": 2,
+          "latest_post": "2025-10-01 00:23:51.245582",
+          "first_post": "2025-10-01 00:23:51.222626",
+          "monetization_score": 40.0,
+          "days_active": 1,
+          "posts_per_week": 14.0
+        },
+        {
+          "author_handle": "Xegis",
+          "author_wallet": "0x9FC6746f26fD30a26eab6d9078A11F911eee6b36",
+          "total_posts": 1,
+          "avg_word_count": 33.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.259335",
+          "first_post": "2025-10-01 00:23:51.259335",
+          "monetization_score": 22.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        },
+        {
+          "author_handle": "crypto_trader",
+          "author_wallet": "0x35132dD5D58A757B3E44e7BcfaDc4e21ea6Ee9D8",
+          "total_posts": 1,
+          "avg_word_count": 36.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 1,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.264046",
+          "first_post": "2025-10-01 00:23:51.264046",
+          "monetization_score": 62.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        },
+        {
+          "author_handle": "player",
+          "author_wallet": "0x935b1a0d3202eecf74c3E2614743A08feD8c06a2",
+          "total_posts": 1,
+          "avg_word_count": 30.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.254581",
+          "first_post": "2025-10-01 00:23:51.254581",
+          "monetization_score": 22.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        },
+        {
+          "author_handle": "zealbori",
+          "author_wallet": "0xeB8507F5553C366E6a2E8ffe35DBCB06FdF282A7",
+          "total_posts": 1,
+          "avg_word_count": 41.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 1,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.231772",
+          "first_post": "2025-10-01 00:23:51.231772",
+          "monetization_score": 62.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        }
+      ],
+      "top_performers": [
+        {
+          "author_handle": "crypto_trader",
+          "author_wallet": "0x35132dD5D58A757B3E44e7BcfaDc4e21ea6Ee9D8",
+          "total_posts": 1,
+          "avg_word_count": 36.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 1,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.264046",
+          "first_post": "2025-10-01 00:23:51.264046",
+          "monetization_score": 62.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        },
+        {
+          "author_handle": "zealbori",
+          "author_wallet": "0xeB8507F5553C366E6a2E8ffe35DBCB06FdF282A7",
+          "total_posts": 1,
+          "avg_word_count": 41.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 1,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.231772",
+          "first_post": "2025-10-01 00:23:51.231772",
+          "monetization_score": 62.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        },
+        {
+          "author_handle": "Rani Haddad",
+          "author_wallet": "0x089FCE8bE711CABc806d69B1d0d5aebd52A06455",
+          "total_posts": 2,
+          "avg_word_count": 40.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 2,
+          "token_gated_posts": 1,
+          "categories_covered": 2,
+          "latest_post": "2025-10-01 00:23:51.245582",
+          "first_post": "2025-10-01 00:23:51.222626",
+          "monetization_score": 40.0,
+          "days_active": 1,
+          "posts_per_week": 14.0
+        },
+        {
+          "author_handle": "jacq",
+          "author_wallet": "0x69F3dAb38223298520aF6AA4bcB308d4411C2552",
+          "total_posts": 5,
+          "avg_word_count": 40.6,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 5,
+          "token_gated_posts": 0,
+          "categories_covered": 5,
+          "latest_post": "2025-10-01 00:23:51.240965",
+          "first_post": "2025-10-01 00:23:51.213101",
+          "monetization_score": 32.5,
+          "days_active": 1,
+          "posts_per_week": 35.0
+        },
+        {
+          "author_handle": "Xegis",
+          "author_wallet": "0x9FC6746f26fD30a26eab6d9078A11F911eee6b36",
+          "total_posts": 1,
+          "avg_word_count": 33.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.259335",
+          "first_post": "2025-10-01 00:23:51.259335",
+          "monetization_score": 22.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        }
+      ],
+      "most_consistent": [
+        {
+          "author_handle": "jacq",
+          "author_wallet": "0x69F3dAb38223298520aF6AA4bcB308d4411C2552",
+          "total_posts": 5,
+          "avg_word_count": 40.6,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 5,
+          "token_gated_posts": 0,
+          "categories_covered": 5,
+          "latest_post": "2025-10-01 00:23:51.240965",
+          "first_post": "2025-10-01 00:23:51.213101",
+          "monetization_score": 32.5,
+          "days_active": 1,
+          "posts_per_week": 35.0
+        },
+        {
+          "author_handle": "Rani Haddad",
+          "author_wallet": "0x089FCE8bE711CABc806d69B1d0d5aebd52A06455",
+          "total_posts": 2,
+          "avg_word_count": 40.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 2,
+          "token_gated_posts": 1,
+          "categories_covered": 2,
+          "latest_post": "2025-10-01 00:23:51.245582",
+          "first_post": "2025-10-01 00:23:51.222626",
+          "monetization_score": 40.0,
+          "days_active": 1,
+          "posts_per_week": 14.0
+        },
+        {
+          "author_handle": "Xegis",
+          "author_wallet": "0x9FC6746f26fD30a26eab6d9078A11F911eee6b36",
+          "total_posts": 1,
+          "avg_word_count": 33.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.259335",
+          "first_post": "2025-10-01 00:23:51.259335",
+          "monetization_score": 22.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        },
+        {
+          "author_handle": "crypto_trader",
+          "author_wallet": "0x35132dD5D58A757B3E44e7BcfaDc4e21ea6Ee9D8",
+          "total_posts": 1,
+          "avg_word_count": 36.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 1,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.264046",
+          "first_post": "2025-10-01 00:23:51.264046",
+          "monetization_score": 62.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        },
+        {
+          "author_handle": "player",
+          "author_wallet": "0x935b1a0d3202eecf74c3E2614743A08feD8c06a2",
+          "total_posts": 1,
+          "avg_word_count": 30.0,
+          "avg_reading_time": 1.0,
+          "paywall_posts": 0,
+          "tip_posts": 1,
+          "token_gated_posts": 0,
+          "categories_covered": 1,
+          "latest_post": "2025-10-01 00:23:51.254581",
+          "first_post": "2025-10-01 00:23:51.254581",
+          "monetization_score": 22.5,
+          "days_active": 1,
+          "posts_per_week": 7.0
+        }
+      ],
+      "summary": {
+        "total_creators": 6,
+        "avg_posts_per_creator": 1.8333333333333333,
+        "avg_monetization_score": 40.416666666666664,
+        "top_monetization_score": 62.5
+      }
+    },
+    "collaboration_opportunities": [
+      {
+        "creator1": "Xegis",
+        "creator2": "player",
+        "similarity": 0.5994,
+        "complementary_score": 0.8,
+        "opportunity_type": "content_collaboration",
+        "potential_impact": 0.47952000000000006
+      },
+      {
+        "creator1": "crypto_trader",
+        "creator2": "zealbori",
+        "similarity": 0.599,
+        "complementary_score": 0.8,
+        "opportunity_type": "content_collaboration",
+        "potential_impact": 0.4792
+      },
+      {
+        "creator1": "Xegis",
+        "creator2": "jacq",
+        "similarity": 0.51848,
+        "complementary_score": 0.78,
+        "opportunity_type": "mentor_mentee",
+        "potential_impact": 0.40441440000000006
+      },
+      {
+        "creator1": "jacq",
+        "creator2": "player",
+        "similarity": 0.51788,
+        "complementary_score": 0.78,
+        "opportunity_type": "mentor_mentee",
+        "potential_impact": 0.40394640000000004
+      }
+    ],
+    "content_opportunities": {
+      "category_analysis": [
+        {
+          "category": "trading",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 36.0,
+          "paywall_posts": 1,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "tokens",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 32.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "sethix system exposure",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 33.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "personal",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 30.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "people",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 43.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "history",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 36.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "ecosystem",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 34.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "culture",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 48.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "crypto",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 48.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "bitcoin",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 41.0,
+          "paywall_posts": 1,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "adoption",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 42.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        }
+      ],
+      "underserved_categories": [
+        {
+          "category": "trading",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 36.0,
+          "paywall_posts": 1,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "tokens",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 32.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "sethix system exposure",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 33.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "personal",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 30.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "people",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 43.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "history",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 36.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "ecosystem",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 34.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "culture",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 48.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "crypto",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 48.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "bitcoin",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 41.0,
+          "paywall_posts": 1,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "adoption",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 42.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        }
+      ],
+      "opportunity_categories": [
+        {
+          "category": "trading",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 36.0,
+          "paywall_posts": 1,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "tokens",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 32.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "sethix system exposure",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 33.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "people",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 43.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "history",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 36.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "ecosystem",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 34.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "culture",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 48.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "crypto",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 48.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "bitcoin",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 41.0,
+          "paywall_posts": 1,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        },
+        {
+          "category": "adoption",
+          "post_count": 1,
+          "creator_count": 1,
+          "avg_word_count": 42.0,
+          "paywall_posts": 0,
+          "market_share": 9.09,
+          "creator_density": 1.0
+        }
+      ],
+      "insights": {
+        "total_categories": 11,
+        "most_competitive": "trading",
+        "least_competitive": "trading",
+        "highest_monetization": "trading"
+      }
+    },
+    "platform_metrics": {
+      "total_stats": {
+        "total_posts": 11,
+        "unique_creators": 6,
+        "unique_publications": 6,
+        "avg_word_count": 38.45454545454545,
+        "paywall_posts": 2
+      },
+      "growth_data": [
+        {
+          "date": "2025-10-01",
+          "daily_posts": 11,
+          "daily_creators": 6
+        }
+      ],
+      "top_categories": [
+        {
+          "category": "trading",
+          "count": 1
+        },
+        {
+          "category": "tokens",
+          "count": 1
+        },
+        {
+          "category": "sethix system exposure",
+          "count": 1
+        },
+        {
+          "category": "personal",
+          "count": 1
+        },
+        {
+          "category": "people",
+          "count": 1
+        },
+        {
+          "category": "history",
+          "count": 1
+        },
+        {
+          "category": "ecosystem",
+          "count": 1
+        },
+        {
+          "category": "culture",
+          "count": 1
+        },
+        {
+          "category": "crypto",
+          "count": 1
+        },
+        {
+          "category": "bitcoin",
+          "count": 1
+        }
+      ],
+      "creator_leaderboard": [
+        {
+          "author_handle": "jacq",
+          "post_count": 5,
+          "avg_words": 40.6,
+          "monetized_posts": 0
+        },
+        {
+          "author_handle": "Rani Haddad",
+          "post_count": 2,
+          "avg_words": 40.0,
+          "monetized_posts": 0
+        },
+        {
+          "author_handle": "zealbori",
+          "post_count": 1,
+          "avg_words": 41.0,
+          "monetized_posts": 1
+        },
+        {
+          "author_handle": "player",
+          "post_count": 1,
+          "avg_words": 30.0,
+          "monetized_posts": 0
+        },
+        {
+          "author_handle": "crypto_trader",
+          "post_count": 1,
+          "avg_words": 36.0,
+          "monetized_posts": 1
+        },
+        {
+          "author_handle": "Xegis",
+          "post_count": 1,
+          "avg_words": 33.0,
+          "monetized_posts": 0
+        }
+      ]
+    }
+  },
+  "action_items": [
+    {
+      "priority": "critical",
+      "item": "Implement creator retention program",
+      "timeline": "30 days",
+      "owner": "Community Team"
+    },
+    {
+      "priority": "high",
+      "item": "Launch collaboration matching system",
+      "timeline": "60 days",
+      "owner": "Product Team"
+    },
+    {
+      "priority": "medium",
+      "item": "Develop token monetization features",
+      "timeline": "90 days",
+      "owner": "Engineering Team"
+    }
+  ]
+}
